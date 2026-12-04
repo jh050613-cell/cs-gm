@@ -554,6 +554,30 @@
       text-align: right;
     }
 
+    .doc-extra-rows {
+      margin-top: 6px;
+      padding-top: 5px;
+      border-top: 1px dashed rgba(20, 24, 31, 0.18);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .doc-extra-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      font-size: 0.7rem;
+      color: var(--ink-muted);
+    }
+
+    .doc-extra-row strong {
+      color: var(--ink-dark);
+      font-weight: 600;
+      text-align: right;
+    }
+
     .doc-footer-note {
       display: none;
       margin-top: 12px;
@@ -565,6 +589,13 @@
 
     .zoom-modal-body .doc-footer-note {
       display: block;
+    }
+
+    .zoom-modal-body .doc-extra-row,
+    .zoom-modal-body .coupon-extra-row,
+    .zoom-modal-body .receipt-meta-row,
+    .zoom-modal-body .receipt-discount-row {
+      font-size: 0.86rem;
     }
 
     /* Coupon Card */
@@ -585,6 +616,13 @@
       color: var(--ink-muted);
       font-size: 0.8rem;
       padding: 12px 6px;
+    }
+
+    .coupon-empty-sub {
+      display: block;
+      margin-top: 4px;
+      font-size: 0.7rem;
+      color: #64748b;
     }
 
     .coupon-name {
@@ -608,11 +646,46 @@
       padding-bottom: 2px;
     }
 
+    .coupon-extra-rows {
+      margin-top: 3px;
+      padding-top: 4px;
+      border-top: 1px dashed rgba(20, 24, 31, 0.18);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .coupon-extra-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.7rem;
+      color: var(--ink-muted);
+    }
+
+    .coupon-extra-row strong {
+      color: var(--ink-dark);
+      font-weight: 600;
+      text-align: right;
+    }
+
     /* Receipt Card */
+    .receipt-meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.68rem;
+      color: var(--ink-muted);
+      padding-bottom: 4px;
+      margin-bottom: 4px;
+      border-bottom: 1px dashed rgba(20, 24, 31, 0.18);
+    }
+
     .receipt-list {
       display: flex;
       flex-direction: column;
-      gap: 4px;
+      gap: 3px;
       flex: 1;
     }
 
@@ -621,9 +694,9 @@
       justify-content: space-between;
       align-items: flex-start;
       gap: 8px;
-      padding-bottom: 4px;
+      padding-bottom: 3px;
       border-bottom: 1px solid rgba(20, 24, 31, 0.08);
-      font-size: 0.77rem;
+      font-size: 0.75rem;
     }
 
     .receipt-item-name {
@@ -633,7 +706,7 @@
     }
 
     .receipt-item-note {
-      font-size: 0.68rem;
+      font-size: 0.67rem;
       color: var(--ink-muted);
       display: block;
     }
@@ -644,12 +717,12 @@
     }
 
     .receipt-pay-row {
-      margin-top: 6px;
+      margin-top: 5px;
       padding-top: 5px;
       border-top: 1px solid rgba(20, 24, 31, 0.14);
       display: flex;
       justify-content: space-between;
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       color: var(--ink-muted);
     }
 
@@ -657,15 +730,23 @@
       color: var(--ink-dark);
     }
 
+    .receipt-discount-row {
+      margin-top: 3px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.7rem;
+      color: var(--ink-muted);
+    }
+
     .receipt-total-bar {
-      margin-top: 5px;
-      padding-top: 5px;
+      margin-top: 4px;
+      padding-top: 4px;
       border-top: 1px dashed rgba(20, 24, 31, 0.28);
       display: flex;
       justify-content: space-between;
       align-items: baseline;
       font-weight: 700;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
     }
 
     /* Stamp */
@@ -931,76 +1012,201 @@
 
     .result-card {
       width: 100%;
-      max-width: 560px;
+      max-width: 640px;
       background-color: var(--paper-receipt);
       color: var(--ink-dark);
       border-radius: 10px;
-      padding: 26px 30px;
+      padding: 20px 26px;
       box-shadow: 0 20px 44px rgba(0, 0, 0, 0.45);
     }
 
     .result-kicker {
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
       color: var(--ink-muted);
-      margin-bottom: 4px;
+      margin-bottom: 2px;
     }
 
     .result-card h1 {
-      font-size: 1.4rem;
+      font-size: 1.32rem;
       font-weight: 700;
       letter-spacing: -0.02em;
     }
 
     .result-sub {
-      font-size: 0.88rem;
+      font-size: 0.84rem;
       color: var(--ink-muted);
-      margin-top: 4px;
-      padding-bottom: 14px;
+      margin-top: 3px;
+      padding-bottom: 10px;
       border-bottom: 1px dashed rgba(20, 24, 31, 0.25);
     }
 
     .result-rows {
       display: flex;
       flex-direction: column;
-      gap: 10px;
-      margin: 16px 0;
+      gap: 7px;
+      margin: 12px 0;
     }
 
     .result-row {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      font-size: 0.92rem;
+      font-size: 0.88rem;
     }
 
     .result-row.total {
-      padding-top: 10px;
+      padding-top: 8px;
       border-top: 1px dashed rgba(20, 24, 31, 0.25);
-      font-size: 1.08rem;
+      font-size: 1.04rem;
       font-weight: 700;
     }
 
+    /* Visual Next-Day Rule Briefing Card */
     .next-rule-preview {
-      margin: 14px 0 18px;
+      margin: 10px 0 12px;
       padding: 12px 14px;
       background-color: #ebe6da;
-      border: 1px solid rgba(20, 24, 31, 0.16);
-      border-radius: 6px;
-      font-size: 0.84rem;
+      border: 1px solid rgba(20, 24, 31, 0.2);
+      border-left: 4px solid var(--accent-amber);
+      border-radius: 7px;
+      font-size: 0.82rem;
+      color: var(--ink-dark);
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .rule-roadmap {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+    }
+
+    .roadmap-step {
+      padding: 5px 8px;
+      border-radius: 5px;
+      border: 1px solid rgba(20, 24, 31, 0.14);
+      background-color: rgba(255, 255, 255, 0.55);
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+    }
+
+    .roadmap-step strong {
+      font-size: 0.74rem;
       color: var(--ink-dark);
     }
 
-    .next-rule-preview strong {
-      display: block;
-      margin-bottom: 3px;
+    .roadmap-step.done {
+      border-color: rgba(5, 150, 105, 0.35);
+      background-color: rgba(5, 150, 105, 0.08);
+    }
+
+    .roadmap-step.done span {
+      color: var(--accent-approve);
+      font-weight: 700;
+    }
+
+    .roadmap-step.next {
+      border-color: rgba(217, 119, 6, 0.65);
+      background-color: rgba(245, 158, 11, 0.16);
+    }
+
+    .roadmap-step.next span {
+      color: #b45309;
+      font-weight: 700;
+    }
+
+    .next-rule-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .next-rule-badge {
+      padding: 2px 7px;
+      border-radius: 4px;
+      background-color: #14181f;
+      color: #fbbf24;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .next-rule-title {
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--ink-dark);
+    }
+
+    .next-rule-desc {
+      font-size: 0.8rem;
+      color: #334155;
+      line-height: 1.42;
+    }
+
+    .next-rule-target {
+      padding: 4px 8px;
+      border-radius: 4px;
+      background-color: rgba(20, 24, 31, 0.07);
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--ink-dark);
+    }
+
+    .next-rule-examples {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .rule-ex-box {
+      padding: 7px 9px;
+      border-radius: 5px;
+      background-color: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(20, 24, 31, 0.12);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .rule-ex-box.pass {
+      border-left: 3px solid var(--accent-approve);
+    }
+
+    .rule-ex-box.fail {
+      border-left: 3px solid var(--accent-deny);
+    }
+
+    .rule-ex-tag {
+      font-size: 0.69rem;
+      font-weight: 700;
+    }
+
+    .rule-ex-box.pass .rule-ex-tag {
+      color: var(--accent-approve);
+    }
+
+    .rule-ex-box.fail .rule-ex-tag {
+      color: var(--accent-deny);
+    }
+
+    .rule-ex-text {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--ink-dark);
     }
 
     .result-note {
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       color: var(--ink-muted);
-      margin-bottom: 18px;
-      line-height: 1.5;
+      margin-bottom: 14px;
+      line-height: 1.45;
     }
 
     .result-actions {
@@ -1013,7 +1219,217 @@
       text-align: center;
     }
 
+    /* 알바생 스트레스 게이지 & 카운터 회복 아이템 */
+    .stress-meter {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 10px;
+      border-radius: 6px;
+      background-color: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      transition: border-color 180ms ease, box-shadow 220ms ease;
+    }
+
+    .stress-meter.warn {
+      border-color: rgba(245, 158, 11, 0.55);
+    }
+
+    .stress-meter.danger {
+      border-color: rgba(225, 29, 72, 0.78);
+      box-shadow: 0 0 12px rgba(225, 29, 72, 0.25);
+    }
+
+    .stress-meter.heal-flash {
+      border-color: rgba(16, 185, 129, 0.85);
+      box-shadow: 0 0 14px rgba(16, 185, 129, 0.35);
+    }
+
+    .stress-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--ink-light-muted);
+    }
+
+    .stress-track {
+      width: 74px;
+      height: 8px;
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .stress-fill {
+      height: 100%;
+      width: 0%;
+      background-color: #10b981;
+      border-radius: 4px;
+      transition: width 260ms var(--ease-snap), background-color 200ms ease;
+    }
+
+    .stress-fill.warn {
+      background-color: var(--accent-amber);
+    }
+
+    .stress-fill.danger {
+      background-color: var(--accent-deny);
+    }
+
+    .stress-value {
+      font-size: 0.8rem;
+      font-weight: 700;
+      min-width: 36px;
+      text-align: right;
+      color: var(--ink-light);
+    }
+
+    .stress-value.warn {
+      color: var(--accent-amber);
+    }
+
+    .stress-value.danger {
+      color: #fb7185;
+    }
+
+    .timer-readout.boost-flash {
+      color: #34d399;
+    }
+
+    .decision-row {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 12px;
+      align-items: stretch;
+      flex-shrink: 0;
+    }
+
+    .decision-row .decision-area {
+      min-width: 0;
+    }
+
+    .counter-items-tray {
+      position: relative;
+      display: flex;
+      align-items: stretch;
+      gap: 8px;
+      padding: 4px 6px;
+      background-color: var(--bg-counter);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+    }
+
+    .counter-items-label {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 0 6px 0 4px;
+      border-right: 1px solid var(--border-subtle);
+      font-size: 0.69rem;
+      font-weight: 700;
+      color: var(--ink-light-muted);
+      line-height: 1.25;
+      white-space: nowrap;
+    }
+
+    .btn-item {
+      min-height: 38px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background-color: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-align: left;
+      transition: transform 140ms var(--ease-snap), background-color 140ms ease, border-color 140ms ease, opacity 140ms ease;
+    }
+
+    .btn-item:hover:not(:disabled) {
+      background-color: #273344;
+      border-color: var(--border-strong);
+      transform: translateY(-1px);
+    }
+
+    .btn-item:disabled {
+      opacity: 0.42;
+      cursor: not-allowed;
+    }
+
+    .btn-item img {
+      width: 24px;
+      height: 24px;
+      display: block;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .item-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .item-name-row {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--ink-light);
+      white-space: nowrap;
+    }
+
+    .item-count {
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--accent-amber);
+    }
+
+    .item-effect {
+      font-size: 0.67rem;
+      color: var(--ink-light-muted);
+      white-space: nowrap;
+    }
+
+    .item-toast {
+      position: absolute;
+      bottom: calc(100% + 6px);
+      left: 0;
+      padding: 5px 10px;
+      border-radius: 6px;
+      background-color: #10151c;
+      border: 1px solid var(--accent-amber);
+      color: var(--ink-light);
+      font-size: 0.76rem;
+      font-weight: 600;
+      white-space: nowrap;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+      pointer-events: none;
+      z-index: 20;
+    }
+
+    .result-card.fired {
+      border-top: 5px solid var(--accent-deny);
+    }
+
+    .result-card.fired .result-kicker {
+      color: var(--accent-deny);
+    }
+
+    @media (max-width: 1120px) {
+      .top-bar {
+        flex-wrap: wrap;
+        gap: 8px 14px;
+      }
+    }
+
     @media (max-width: 959px) {
+      .decision-row {
+        grid-template-columns: 1fr;
+      }
+      .counter-items-tray {
+        justify-content: flex-start;
+      }
       .documents-grid {
         grid-template-columns: 1fr;
       }
@@ -1050,6 +1466,17 @@
       .result-actions {
         flex-direction: column;
       }
+      .counter-items-tray {
+        flex-wrap: wrap;
+      }
+      .counter-items-label {
+        border-right: none;
+        padding-right: 0;
+      }
+      .rule-roadmap,
+      .next-rule-examples {
+        grid-template-columns: 1fr;
+      }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -1079,6 +1506,14 @@
       </div>
 
       <div class="top-right">
+        <div id="stress-meter" class="stress-meter" aria-label="알바생 스트레스 게이지">
+          <span class="stress-label">스트레스</span>
+          <div class="stress-track" aria-hidden="true">
+            <div id="stress-fill" class="stress-fill"></div>
+          </div>
+          <span id="stress-value" class="stress-value mono">0%</span>
+        </div>
+        <span class="meta-sep" aria-hidden="true">·</span>
         <div id="timer-readout" class="timer-readout mono">제한시간 30초</div>
         <span class="meta-sep" aria-hidden="true">·</span>
         <div class="wage-box">
@@ -1148,8 +1583,9 @@
                   </div>
                 </div>
               </div>
+              <div id="id-extra-rows" class="doc-extra-rows hidden"></div>
             </div>
-            <div class="doc-footer-note">법정 신분증 여부와 출생연도·만료일을 확인하세요.</div>
+            <div class="doc-footer-note">법정 신분증 여부와 출생연도·만료일·세부 발급 내역을 확인하세요.</div>
             <div id="stamp-slot"></div>
           </article>
 
@@ -1163,7 +1599,7 @@
               <h3 class="doc-title">할인·행사 쿠폰</h3>
               <div id="coupon-body" class="coupon-box"></div>
             </div>
-            <div class="doc-footer-note">유효기간과 최소 구매 조건·대상 품목을 확인하세요.</div>
+            <div class="doc-footer-note">유효기간과 최소 구매 조건·대상 품목·제한 조항을 확인하세요.</div>
           </article>
 
           <!-- 3. 영수증 -->
@@ -1174,11 +1610,13 @@
                 <span class="doc-zoom-hint">눌러서 확대</span>
               </div>
               <h3 class="doc-title">포스(POS) 영수증</h3>
+              <div id="receipt-meta-row" class="receipt-meta-row hidden"></div>
               <div id="receipt-list" class="receipt-list"></div>
               <div class="receipt-pay-row">
                 <span id="receipt-pay-method">체크카드</span>
                 <span>명의: <strong id="receipt-pay-holder">김민수</strong></span>
               </div>
+              <div id="receipt-discount-row" class="receipt-discount-row hidden"></div>
               <div class="receipt-total-bar">
                 <span>결제 예정 금액</span>
                 <span id="receipt-total" class="mono">0원</span>
@@ -1187,27 +1625,51 @@
           </article>
         </section>
 
-        <!-- Judgment Controls & Result Feedback (승인 왼쪽, 거절 오른쪽 유지) -->
-        <section class="decision-area">
-          <div id="action-buttons" class="action-buttons">
-            <button id="btn-approve" type="button" class="btn-approve">
-              <span>승인</span>
-              <span class="key-hint">A</span>
-            </button>
-            <button id="btn-deny" type="button" class="btn-deny">
-              <span>거절</span>
-              <span class="key-hint">D</span>
-            </button>
-          </div>
-
-          <div id="feedback-panel" class="feedback-panel hidden">
-            <div>
-              <div id="feedback-title" class="feedback-title">판정 결과</div>
-              <div id="feedback-reason" class="feedback-reason">사유</div>
+        <!-- Counter Recovery Items (Left) & Judgment Controls (승인 왼쪽, 거절 오른쪽 유지) -->
+        <div class="decision-row">
+          <aside class="counter-items-tray" aria-label="카운터 회복 아이템">
+            <div id="item-toast" class="item-toast hidden" role="status" aria-live="polite"></div>
+            <div class="counter-items-label">
+              <span>카운터</span>
+              <span>비치품</span>
             </div>
-            <button id="btn-next" type="button" class="btn-primary">다음 손님 맞이 (Space)</button>
-          </div>
-        </section>
+            <button id="btn-item-bacchus" type="button" class="btn-item" title="박카스 복용: 스트레스 30% 감소 (단축키 1)">
+              <img id="icon-bacchus" alt="박카스" />
+              <span class="item-text">
+                <span class="item-name-row">박카스 <span id="count-bacchus" class="item-count mono">x2</span></span>
+                <span class="item-effect">스트레스 -30%</span>
+              </span>
+            </button>
+            <button id="btn-item-coffee" type="button" class="btn-item" title="커피 섭취: 현재 손님 제한시간 30초 리셋 (단축키 2)">
+              <img id="icon-coffee" alt="커피" />
+              <span class="item-text">
+                <span class="item-name-row">커피 <span id="count-coffee" class="item-count mono">x2</span></span>
+                <span class="item-effect">시간 30초 리셋</span>
+              </span>
+            </button>
+          </aside>
+
+          <section class="decision-area">
+            <div id="action-buttons" class="action-buttons">
+              <button id="btn-approve" type="button" class="btn-approve">
+                <span>승인</span>
+                <span class="key-hint">A</span>
+              </button>
+              <button id="btn-deny" type="button" class="btn-deny">
+                <span>거절</span>
+                <span class="key-hint">D</span>
+              </button>
+            </div>
+
+            <div id="feedback-panel" class="feedback-panel hidden">
+              <div>
+                <div id="feedback-title" class="feedback-title">판정 결과</div>
+                <div id="feedback-reason" class="feedback-reason">사유</div>
+              </div>
+              <button id="btn-next" type="button" class="btn-primary">다음 손님 맞이 (Space)</button>
+            </div>
+          </section>
+        </div>
       </section>
 
       <!-- ① 일차 정산 & 최종 결과 화면 -->
@@ -1229,6 +1691,10 @@
             <div class="result-row">
               <span>누적 전체 정답 / 오답</span>
               <strong id="res-total-counts" class="mono">0건 / 0건</strong>
+            </div>
+            <div class="result-row">
+              <span>누적 스트레스</span>
+              <strong id="res-stress" class="mono">0%</strong>
             </div>
             <div class="result-row">
               <span>시작 대비 시급 변동</span>
@@ -1285,6 +1751,13 @@
       var FINE_AMOUNT = 1000;
       var TIME_LIMIT_SEC = 30;
       var STORAGE_KEY = "night_mart_stage3_best_v1";
+      var STRESS_MAX = 100;
+      var STRESS_WRONG = 35;
+      var STRESS_TIMEOUT = 40;
+      var BACCHUS_HEAL = 30;
+      var BACCHUS_MAX_USES = 2;
+      var COFFEE_MAX_USES = 2;
+      var ITEM_ICONS = {"bacchus":"data:image/png;base64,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","coffee":"data:image/png;base64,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"};
 
       /* =========================================================================
        * ② Web Audio API 짧은 효과음 + 음소거 토글
@@ -1366,12 +1839,21 @@
         {
           day: 1,
           dateStr: "2026-12-03",
+          complexityLabel: "서류 1단계 · 기본 항목",
           rules: [
             { title: "1. 주류·담배 연령 확인", desc: "2007년생 이전만 구매 가능. 2008년생 이후 및 학생증 제시는 거절.", isNew: false },
             { title: "2. 신분증·쿠폰 유효기간", desc: "오늘(2026-12-03) 이전으로 만료된 신분증·쿠폰은 거절.", isNew: false },
             { title: "3. 쿠폰 최소 금액·조건", desc: "쿠폰 최소 구매 금액과 대상 품목이 영수증과 일치해야 승인.", isNew: false }
           ],
-          nextRulePreview: "Day 2 신규 규칙 예고: 4. 결제 카드 명의자 일치 확인 (신분증 성명과 영수증 카드 명의가 다르면 거절)",
+          nextRuleBriefing: {
+            nextDay: 2,
+            badge: "DAY 2 신규 규칙 (+1)",
+            title: "4. 결제 카드 명의자 일치 확인",
+            summary: "카드 결제 시 영수증에 표시된 카드 명의자와 손님의 신분증 성명이 반드시 일치해야 승인할 수 있습니다.",
+            checkTarget: "대조 항목: [신분증 성명] ↔ [POS 영수증 카드 명의] (+ 상세 서류 항목 확장)",
+            passExample: { label: "승인 예시", text: "신분증: 김민수  =  카드 명의: 김민수" },
+            failExample: { label: "거절 예시", text: "신분증: 김민수  ≠  카드 명의: 박지훈" }
+          },
           customers: [
             {
               imageKey: "office_worker",
@@ -1447,47 +1929,104 @@
         {
           day: 2,
           dateStr: "2026-12-04",
+          complexityLabel: "서류 2단계 · 상세 검증",
           rules: [
             { title: "1. 주류·담배 연령 확인", desc: "2007년생 이전만 구매 가능. 2008년생 이후 및 학생증 거절.", isNew: false },
             { title: "2. 신분증·쿠폰 유효기간", desc: "오늘(2026-12-04) 이전으로 만료된 신분증·쿠폰은 거절.", isNew: false },
             { title: "3. 쿠폰 최소 금액·조건", desc: "쿠폰 최소 구매 금액과 대상 품목이 영수증과 일치해야 승인.", isNew: false },
             { title: "4. 결제 카드 명의 확인", desc: "카드 결제 시 영수증의 카드 명의자와 신분증 성명이 다르면 거절.", isNew: true }
           ],
-          nextRulePreview: "Day 3 신규 규칙 예고: 5. 폐기·소비기한 경과 금지 (소비기한이 오늘 날짜 00:00 이전인 식품은 판매 거절)",
+          nextRuleBriefing: {
+            nextDay: 3,
+            badge: "DAY 3 신규 규칙 (+1)",
+            title: "5. 폐기·소비기한 경과 상품 판매 금지",
+            summary: "영수증에 찍힌 식품의 소비기한이 당일(2026-12-05 00:00) 이전으로 경과한 품목이 하나라도 있으면 거절합니다.",
+            checkTarget: "대조 항목: [POS 영수증 모든 품목별 소비기한] (+ 다품목·정밀 서류 확장)",
+            passExample: { label: "승인 예시", text: "도시락 소비기한 2026-12-06 10:00 (정상)" },
+            failExample: { label: "거절 예시", text: "삼각김밥 소비기한 2026-12-04 22:00 (경과)" }
+          },
           customers: [
             {
               imageKey: "neighbor_man",
               time: "00:35",
               label: "동네 주민",
               demeanor: "계산대 앞에 서성임",
-              dialogue: "라면이랑 물 하나 살 건데, 이 1,000원 할인 쿠폰 바로 적용해 주세요.",
-              id: { type: "주민등록증", issuer: "인천 연수구", photoTag: "성인 남성", name: "최현우", birth: "1993-08-19", expiry: "영구 유효" },
-              coupon: { hasCoupon: true, title: "심야 장보기 1,000원 할인 쿠폰", expiry: "2026-12-20", condition: "5,000원 이상 구매 시 사용 가능", target: "총 구매액 2,400원" },
+              dialogue: "라면이랑 물, 껌까지 집어왔는데 이 1,000원 할인 쿠폰 바로 적용해 주세요.",
+              id: {
+                type: "주민등록증",
+                issuer: "인천 연수구",
+                photoTag: "성인 남성",
+                name: "최현우",
+                birth: "1993-08-19",
+                expiry: "영구 유효",
+                extraFields: [
+                  { label: "발급일자", value: "2018-04-12", mono: true },
+                  { label: "등록지", value: "인천 연수구 송도동" }
+                ]
+              },
+              coupon: {
+                hasCoupon: true,
+                title: "심야 장보기 1,000원 할인 쿠폰",
+                expiry: "2026-12-20",
+                condition: "5,000원 이상 구매 시 사용 가능",
+                target: "총 구매액 3,400원",
+                extraFields: [
+                  { label: "쿠폰번호", value: "NM-2612-0411", mono: true },
+                  { label: "제한조항", value: "단독 사용 · 주류/담배 제외" }
+                ]
+              },
               items: [
-                { name: "컵라면 큰사발", note: "일반 식품", price: 1400, expired: false },
-                { name: "생수 500ml", note: "일반 음료", price: 1000, expired: false }
+                { name: "컵라면 큰사발", note: "일반 식품 · 소비기한 2027-05-10", price: 1400, expired: false },
+                { name: "생수 500ml", note: "일반 음료 · 소비기한 2027-09-01", price: 1000, expired: false },
+                { name: "자일리톨 껌 소형", note: "일반 제과 · 소비기한 2027-08-15", price: 1000, expired: false }
               ],
+              receiptMeta: { posNo: "POS #01", slipNo: "대기 #1204-007", cardNo: "체크 ****-3319" },
+              discountNote: "쿠폰 요청 -1,000원 (조건 확인 필요)",
               payMethod: "체크카드",
               payHolder: "최현우",
-              totalDisplay: "1,400원 (쿠폰 요청)",
+              totalDisplay: "2,400원 (쿠폰 요청)",
               isValid: false,
-              reason: "구매 금액 합계가 2,400원으로 쿠폰 사용 최소 조건(5,000원 이상 구매)에 미달합니다."
+              reason: "구매 금액 합계가 3,400원으로 쿠폰 사용 최소 조건(5,000원 이상 구매)에 미달합니다."
             },
             {
               imageKey: "tired_salaryman",
               time: "01:40",
               label: "야근한 회사원",
               demeanor: "피곤해서 말투가 까칠함",
-              dialogue: "아이고 피곤해... 말 걸지 말고 도시락이랑 커피 쿠폰 빨리 찍어주세요.",
-              id: { type: "운전면허증", issuer: "경기남부경찰청", photoTag: "성인 남성", name: "정성민", birth: "1991-02-04", expiry: "2030-07-15" },
-              coupon: { hasCoupon: true, title: "도시락 동반 캔커피 500원 할인", expiry: "2026-12-31", condition: "도시락 품목 포함 결제 시 적용", target: "제육 정식 도시락 포함" },
+              dialogue: "아이고 피곤해... 말 걸지 말고 도시락이랑 커피, 물티슈 쿠폰까지 빨리 찍어주세요.",
+              id: {
+                type: "운전면허증",
+                issuer: "경기남부경찰청",
+                photoTag: "성인 남성",
+                name: "정성민",
+                birth: "1991-02-04",
+                expiry: "2030-07-15",
+                extraFields: [
+                  { label: "면허번호", value: "13-19-4821**", mono: true },
+                  { label: "등록지", value: "경기 수원시 영통구" }
+                ]
+              },
+              coupon: {
+                hasCoupon: true,
+                title: "도시락 동반 캔커피 500원 할인",
+                expiry: "2026-12-31",
+                condition: "도시락 품목 포함 결제 시 적용",
+                target: "제육 정식 도시락 포함",
+                extraFields: [
+                  { label: "쿠폰번호", value: "NM-2612-0935", mono: true },
+                  { label: "제한조항", value: "1일 1회 · 영수증 분할 불가" }
+                ]
+              },
               items: [
                 { name: "제육 정식 도시락", note: "소비기한 2026-12-05 08:00", price: 5200, expired: false },
-                { name: "아메리카노 캔커피", note: "일반 음료", price: 2400, expired: false }
+                { name: "아메리카노 캔커피", note: "일반 음료 · 소비기한 2027-06-01", price: 2400, expired: false },
+                { name: "휴대용 물티슈 20매", note: "생활잡화 · 비식품", price: 1000, expired: false }
               ],
+              receiptMeta: { posNo: "POS #01", slipNo: "대기 #1204-014", cardNo: "신용 ****-7720" },
+              discountNote: "동반 할인 -500원 (정가 8,600원)",
               payMethod: "신용카드",
               payHolder: "정성민",
-              totalDisplay: "7,100원 (할인 적용)",
+              totalDisplay: "8,100원 (할인 적용)",
               isValid: true,
               reason: "말투는 다소 까칠하지만 운전면허증, 쿠폰 기한·조건, 본인 카드 명의(정성민)가 모두 정상입니다."
             },
@@ -1496,16 +2035,30 @@
               time: "02:50",
               label: "출장 온 직장인",
               demeanor: "다른 사람 카드를 꺼냄",
-              dialogue: "제 카드가 한도 초과라서 동료 카드 빌려왔어요. 맥주랑 안주 결제해 주세요.",
-              id: { type: "주민등록증", issuer: "서울 마포구", photoTag: "성인 남성", name: "김민수", birth: "1999-05-14", expiry: "영구 유효" },
-              coupon: { hasCoupon: false },
+              dialogue: "제 카드가 한도 초과라서 동료 카드 빌려왔어요. 맥주랑 안주 2종 결제해 주세요.",
+              id: {
+                type: "주민등록증",
+                issuer: "서울 마포구",
+                photoTag: "성인 남성",
+                name: "김민수",
+                birth: "1999-05-14",
+                expiry: "영구 유효",
+                extraFields: [
+                  { label: "발급일자", value: "2021-06-18", mono: true },
+                  { label: "등록지", value: "서울 마포구 합정동" }
+                ]
+              },
+              coupon: { hasCoupon: false, emptyNote: "쿠폰 미제시 · 일반 카드 결제" },
               items: [
                 { name: "클라우드 캔맥주 x 2", note: "연령제한 품목 · 주류", price: 5600, expired: false },
-                { name: "구운 아몬드", note: "일반 스낵", price: 2200, expired: false }
+                { name: "구운 아몬드", note: "일반 스낵 · 소비기한 2027-03-22", price: 2200, expired: false },
+                { name: "직화 쇠고기 육포", note: "일반 안주 · 소비기한 2027-02-14", price: 2800, expired: false }
               ],
+              receiptMeta: { posNo: "POS #02", slipNo: "대기 #1204-021", cardNo: "신용 ****-5591" },
+              discountNote: "할인 없음 (정가 10,600원)",
               payMethod: "신용카드",
               payHolder: "박지훈",
-              totalDisplay: "7,800원",
+              totalDisplay: "10,600원",
               isValid: false,
               reason: "신분증 성명(김민수)과 결제 카드 명의자(박지훈)가 일치하지 않아 타인 카드 결제로 거절해야 합니다."
             },
@@ -1514,16 +2067,40 @@
               time: "04:10",
               label: "새벽 운동 손님",
               demeanor: "여유로운 태도",
-              dialogue: "운동 끝나고 마실 생수랑 샐러드예요. 제 카드로 할인 쿠폰 적용해 주세요.",
-              id: { type: "운전면허증", issuer: "서울지방경찰청", photoTag: "성인 여성", name: "이지은", birth: "1996-11-08", expiry: "2029-10-01" },
-              coupon: { hasCoupon: true, title: "샐러드 구매 시 500원 할인", expiry: "2026-12-20", condition: "3,000원 이상 구매 시 사용 가능", target: "닭가슴살 샐러드 포함" },
+              dialogue: "운동 끝나고 마실 생수랑 샐러드, 반숙란이에요. 제 카드로 할인 쿠폰 적용해 주세요.",
+              id: {
+                type: "운전면허증",
+                issuer: "서울지방경찰청",
+                photoTag: "성인 여성",
+                name: "이지은",
+                birth: "1996-11-08",
+                expiry: "2029-10-01",
+                extraFields: [
+                  { label: "면허번호", value: "11-20-6109**", mono: true },
+                  { label: "등록지", value: "서울 강남구 역삼동" }
+                ]
+              },
+              coupon: {
+                hasCoupon: true,
+                title: "샐러드 구매 시 500원 할인",
+                expiry: "2026-12-20",
+                condition: "3,000원 이상 구매 시 사용 가능",
+                target: "닭가슴살 샐러드 포함 (총 7,700원)",
+                extraFields: [
+                  { label: "쿠폰번호", value: "NM-2612-1182", mono: true },
+                  { label: "제한조항", value: "신선식품 1회 1매 적용" }
+                ]
+              },
               items: [
                 { name: "닭가슴살 샐러드", note: "소비기한 2026-12-05 18:00", price: 4500, expired: false },
-                { name: "생수 500ml", note: "일반 음료", price: 1000, expired: false }
+                { name: "생수 500ml", note: "일반 음료 · 소비기한 2027-10-10", price: 1000, expired: false },
+                { name: "반숙란 2구", note: "소비기한 2026-12-06 06:00", price: 2200, expired: false }
               ],
+              receiptMeta: { posNo: "POS #01", slipNo: "대기 #1204-029", cardNo: "체크 ****-9042" },
+              discountNote: "쿠폰 할인 -500원 (정가 7,700원)",
               payMethod: "체크카드",
               payHolder: "이지은",
-              totalDisplay: "5,000원 (할인 적용)",
+              totalDisplay: "7,200원 (할인 적용)",
               isValid: true,
               reason: "유효한 신분증, 쿠폰 기한·조건, 본인 명의 카드(이지은)까지 모두 규정에 부합합니다."
             }
@@ -1532,6 +2109,7 @@
         {
           day: 3,
           dateStr: "2026-12-05",
+          complexityLabel: "서류 3단계 · 정밀 대조",
           rules: [
             { title: "1. 주류·담배 연령 확인", desc: "2007년생 이전만 가능 (2008년생 이후·학생증 거절).", isNew: false },
             { title: "2. 신분증·쿠폰 유효기간", desc: "오늘(2026-12-05) 이전 만료 신분증·쿠폰 거절.", isNew: false },
@@ -1539,23 +2117,39 @@
             { title: "4. 결제 카드 명의 확인", desc: "카드 명의자와 신분증 성명이 다르면 거절.", isNew: false },
             { title: "5. 폐기·소비기한 금지", desc: "소비기한이 오늘(2026-12-05 00:00) 이전인 상품은 판매 거절.", isNew: true }
           ],
-          nextRulePreview: "",
+          nextRuleBriefing: null,
           customers: [
             {
               imageKey: "neighbor_man",
               time: "00:40",
               label: "동네 주민",
-              demeanor: "진열대에서 바로 집어옴",
-              dialogue: "야식 간단히 먹게 삼각김밥이랑 컵라면 제 카드로 계산해 주세요.",
-              id: { type: "주민등록증", issuer: "인천 연수구", photoTag: "성인 남성", name: "최현우", birth: "1993-08-19", expiry: "영구 유효" },
-              coupon: { hasCoupon: false },
+              demeanor: "진열대에서 여러 개를 집어옴",
+              dialogue: "야식 간단히 먹게 생수랑 삼각김밥, 바나나우유, 컵라면 제 카드로 계산해 주세요.",
+              id: {
+                type: "주민등록증",
+                issuer: "인천 연수구",
+                photoTag: "성인 남성",
+                name: "최현우",
+                birth: "1993-08-19",
+                expiry: "영구 유효",
+                extraFields: [
+                  { label: "발급일자", value: "2018-04-12", mono: true },
+                  { label: "등록지", value: "인천 연수구 송도동" },
+                  { label: "검증상태", value: "실물 대조 · 훼손 없음" }
+                ]
+              },
+              coupon: { hasCoupon: false, emptyNote: "쿠폰 미제시 · 일반 정산 대상" },
               items: [
+                { name: "생수 2L", note: "소비기한 2027-08-15 · 일반 음료", price: 1800, expired: false },
                 { name: "참치마요 삼각김밥", note: "소비기한 2026-12-04 22:00 (경과)", price: 1500, expired: true },
-                { name: "컵라면 큰사발", note: "소비기한 2027-04-01", price: 1400, expired: false }
+                { name: "바나나맛 우유", note: "소비기한 2026-12-07 12:00 · 유제품", price: 1700, expired: false },
+                { name: "컵라면 큰사발", note: "소비기한 2027-04-01 · 일반 식품", price: 1400, expired: false }
               ],
+              receiptMeta: { posNo: "POS #01", slipNo: "대기 #1205-004", cardNo: "체크 ****-3319" },
+              discountNote: "할인 없음 · 다품목 일괄 스캔",
               payMethod: "체크카드",
               payHolder: "최현우",
-              totalDisplay: "2,900원",
+              totalDisplay: "6,400원",
               isValid: false,
               reason: "참치마요 삼각김밥의 소비기한(2026-12-04 22:00)이 오늘 날짜(2026-12-05) 이전으로 지나 폐기 대상입니다."
             },
@@ -1564,33 +2158,75 @@
               time: "01:30",
               label: "후드티 손님",
               demeanor: "조심스럽게 신분증을 내밈",
-              dialogue: "저 2007년 12월 1일생인데 올해 기준 맥주 살 수 있죠? 제 카드예요.",
-              id: { type: "주민등록증", issuer: "대구 수성구", photoTag: "성인 확인", name: "권도현", birth: "2007-12-01", expiry: "영구 유효" },
-              coupon: { hasCoupon: false },
+              dialogue: "저 2007년 12월 1일생인데 올해 기준 맥주 살 수 있죠? 안주랑 얼음컵도 제 카드로 해주세요.",
+              id: {
+                type: "주민등록증",
+                issuer: "대구 수성구",
+                photoTag: "성인 확인",
+                name: "권도현",
+                birth: "2007-12-01",
+                expiry: "영구 유효",
+                extraFields: [
+                  { label: "발급일자", value: "2025-12-10", mono: true },
+                  { label: "등록지", value: "대구 수성구 범어동" },
+                  { label: "검증상태", value: "생년월일·본인 사진 정상" }
+                ]
+              },
+              coupon: { hasCoupon: false, emptyNote: "쿠폰 미제시 · 주류 성인 확인 필수" },
               items: [
-                { name: "카스 캔맥주 500ml x 2", note: "연령제한 품목 · 주류", price: 5600, expired: false }
+                { name: "카스 캔맥주 500ml x 2", note: "연령제한 품목 · 주류", price: 5600, expired: false },
+                { name: "새우깡 대봉", note: "소비기한 2027-03-10 · 일반 스낵", price: 2500, expired: false },
+                { name: "얼음컵 레귤러", note: "포장용품 · 유통기한 해당없음", price: 800, expired: false }
               ],
+              receiptMeta: { posNo: "POS #02", slipNo: "대기 #1205-011", cardNo: "체크 ****-2098" },
+              discountNote: "할인 없음 · 연령 인증 통과 필요",
               payMethod: "체크카드",
               payHolder: "권도현",
-              totalDisplay: "5,600원",
+              totalDisplay: "8,900원",
               isValid: true,
-              reason: "2007년생 이전 출생자(2007-12-01)이므로 성인 주류 판매 허용 대상이며 본인 카드까지 모두 정상입니다."
+              reason: "2007년생 이전 출생자(2007-12-01)이므로 성인 주류 판매 허용 대상이며 소비기한·본인 카드까지 모두 정상입니다."
             },
             {
               imageKey: "college_woman",
               time: "02:55",
               label: "밤샘 과제 대학생",
               demeanor: "친구 카드를 내밀며 재촉",
-              dialogue: "김밥이랑 커피 빨리 찍어주세요. 룸메이트 카드로 계산하고 쿠폰도 쓸게요.",
-              id: { type: "운전면허증", issuer: "서울지방경찰청", photoTag: "성인 여성", name: "한소희", birth: "2005-09-12", expiry: "2029-04-30" },
-              coupon: { hasCoupon: true, title: "전 품목 500원 할인 쿠폰", expiry: "2026-12-31", condition: "3,000원 이상 구매 시 사용 가능", target: "총 5,800원" },
+              dialogue: "커피랑 김밥, 초콜릿 빨리 찍어주세요. 룸메이트 카드로 계산하고 쿠폰도 쓸게요.",
+              id: {
+                type: "운전면허증",
+                issuer: "서울지방경찰청",
+                photoTag: "성인 여성",
+                name: "한소희",
+                birth: "2005-09-12",
+                expiry: "2029-04-30",
+                extraFields: [
+                  { label: "면허번호", value: "11-24-7031**", mono: true },
+                  { label: "등록지", value: "서울 서대문구 신촌동" },
+                  { label: "검증상태", value: "실물 면허증 · 적성검사 정상" }
+                ]
+              },
+              coupon: {
+                hasCoupon: true,
+                title: "전 품목 500원 할인 쿠폰",
+                expiry: "2026-12-31",
+                condition: "3,000원 이상 구매 시 사용 가능",
+                target: "총 7,800원 (할인 기준 충족)",
+                extraFields: [
+                  { label: "쿠폰번호", value: "NM-2612-2209", mono: true },
+                  { label: "적용시간", value: "심야 00:00 ~ 05:00 전용" },
+                  { label: "유의사항", value: "폐기 경과·타인 카드 결제 시 무효" }
+                ]
+              },
               items: [
+                { name: "바닐라 라떼 컵커피", note: "소비기한 2026-12-12 · 유음료", price: 2500, expired: false },
                 { name: "스팸 계란 김밥", note: "소비기한 2026-12-04 19:00 (경과)", price: 3300, expired: true },
-                { name: "바닐라 라떼 컵커피", note: "소비기한 2026-12-12", price: 2500, expired: false }
+                { name: "아몬드 초콜릿", note: "소비기한 2027-05-20 · 일반 제과", price: 2000, expired: false }
               ],
+              receiptMeta: { posNo: "POS #01", slipNo: "대기 #1205-018", cardNo: "신용 ****-6403" },
+              discountNote: "쿠폰 요청 -500원 (정가 7,800원)",
               payMethod: "신용카드",
               payHolder: "박지민",
-              totalDisplay: "5,300원 (할인 적용)",
+              totalDisplay: "7,300원 (할인 적용)",
               isValid: false,
               reason: "김밥의 소비기한(2026-12-04 19:00)이 지났고, 결제 카드 명의자(박지민)도 신분증 성명(한소희)과 다릅니다."
             },
@@ -1599,18 +2235,44 @@
               time: "04:45",
               label: "야간 근무 단골",
               demeanor: "미소 지으며 인사함",
-              dialogue: "오늘도 밤새 수고하시네요. 도시락이랑 커피 할인 쿠폰 적용해서 제 카드로 계산할게요.",
-              id: { type: "운전면허증", issuer: "경기남부경찰청", photoTag: "성인 남성", name: "정성민", birth: "1991-02-04", expiry: "2030-07-15" },
-              coupon: { hasCoupon: true, title: "도시락 동반 캔커피 500원 할인", expiry: "2026-12-31", condition: "도시락 품목 포함 결제 시 적용", target: "제육 정식 도시락 포함" },
+              dialogue: "오늘도 밤새 수고하시네요. 도시락, 커피, 요구르트 쿠폰 적용해서 제 카드로 계산할게요.",
+              id: {
+                type: "운전면허증",
+                issuer: "경기남부경찰청",
+                photoTag: "성인 남성",
+                name: "정성민",
+                birth: "1991-02-04",
+                expiry: "2030-07-15",
+                extraFields: [
+                  { label: "면허번호", value: "13-19-4821**", mono: true },
+                  { label: "등록지", value: "경기 수원시 영통구" },
+                  { label: "검증상태", value: "단골 실물 대조 정상" }
+                ]
+              },
+              coupon: {
+                hasCoupon: true,
+                title: "도시락 동반 캔커피 500원 할인",
+                expiry: "2026-12-31",
+                condition: "도시락 품목 포함 결제 시 적용",
+                target: "제육 정식 도시락 포함 (총 9,800원)",
+                extraFields: [
+                  { label: "쿠폰번호", value: "NM-2612-3044", mono: true },
+                  { label: "적용시간", value: "심야 00:00 ~ 06:00 전용" },
+                  { label: "유의사항", value: "본인 명의 결제 · 정상 품목 한정" }
+                ]
+              },
               items: [
-                { name: "제육 정식 도시락", note: "소비기한 2026-12-06 10:00", price: 5200, expired: false },
-                { name: "아메리카노 캔커피", note: "일반 음료", price: 2400, expired: false }
+                { name: "제육 정식 도시락", note: "소비기한 2026-12-06 10:00 · 즉석섭취", price: 5200, expired: false },
+                { name: "아메리카노 캔커피", note: "소비기한 2027-06-01 · 일반 음료", price: 2400, expired: false },
+                { name: "플레인 요구르트 5입", note: "소비기한 2026-12-08 09:00 · 발효유", price: 2200, expired: false }
               ],
+              receiptMeta: { posNo: "POS #01", slipNo: "대기 #1205-027", cardNo: "신용 ****-7720" },
+              discountNote: "동반 할인 -500원 (정가 9,800원)",
               payMethod: "신용카드",
               payHolder: "정성민",
-              totalDisplay: "7,100원 (할인 적용)",
+              totalDisplay: "9,300원 (할인 적용)",
               isValid: true,
-              reason: "신분증, 소비기한(2026-12-06), 쿠폰 기한·조건, 본인 명의 카드(정성민)까지 모든 규정이 완벽히 정상입니다."
+              reason: "신분증, 소비기한(2026-12-06/08), 쿠폰 기한·조건, 본인 명의 카드(정성민)까지 모든 규정이 완벽히 정상입니다."
             }
           ]
         }
@@ -1626,7 +2288,12 @@
         totalWrong: 0,
         waitingNext: false,
         remainSec: TIME_LIMIT_SEC,
-        timerId: null
+        timerId: null,
+        stress: 0,
+        bacchusLeft: BACCHUS_MAX_USES,
+        coffeeLeft: COFFEE_MAX_USES,
+        gameOver: false,
+        toastTimerId: null
       };
 
       var el = {
@@ -1634,6 +2301,9 @@
         metaDay: document.getElementById("meta-day"),
         metaProgress: document.getElementById("meta-progress"),
         metaScore: document.getElementById("meta-score"),
+        stressMeter: document.getElementById("stress-meter"),
+        stressFill: document.getElementById("stress-fill"),
+        stressValue: document.getElementById("stress-value"),
         timerReadout: document.getElementById("timer-readout"),
         timerFill: document.getElementById("timer-fill"),
         wageDelta: document.getElementById("wage-delta"),
@@ -1663,12 +2333,15 @@
         idName: document.getElementById("id-name"),
         idBirth: document.getElementById("id-birth"),
         idExpiry: document.getElementById("id-expiry"),
+        idExtraRows: document.getElementById("id-extra-rows"),
         stampSlot: document.getElementById("stamp-slot"),
 
         couponBody: document.getElementById("coupon-body"),
+        receiptMetaRow: document.getElementById("receipt-meta-row"),
         receiptList: document.getElementById("receipt-list"),
         receiptPayMethod: document.getElementById("receipt-pay-method"),
         receiptPayHolder: document.getElementById("receipt-pay-holder"),
+        receiptDiscountRow: document.getElementById("receipt-discount-row"),
         receiptTotal: document.getElementById("receipt-total"),
 
         actionButtons: document.getElementById("action-buttons"),
@@ -1680,12 +2353,22 @@
         feedbackReason: document.getElementById("feedback-reason"),
         btnNext: document.getElementById("btn-next"),
 
+        btnItemBacchus: document.getElementById("btn-item-bacchus"),
+        btnItemCoffee: document.getElementById("btn-item-coffee"),
+        iconBacchus: document.getElementById("icon-bacchus"),
+        iconCoffee: document.getElementById("icon-coffee"),
+        countBacchus: document.getElementById("count-bacchus"),
+        countCoffee: document.getElementById("count-coffee"),
+        itemToast: document.getElementById("item-toast"),
+
+        resultCard: document.querySelector(".result-card"),
         resultKicker: document.getElementById("result-kicker"),
         resultTitle: document.getElementById("result-title"),
         resultSub: document.getElementById("result-sub"),
         resDayServed: document.getElementById("res-day-served"),
         resDayCounts: document.getElementById("res-day-counts"),
         resTotalCounts: document.getElementById("res-total-counts"),
+        resStress: document.getElementById("res-stress"),
         resDiff: document.getElementById("res-diff"),
         resWage: document.getElementById("res-wage"),
         nextRulePreview: document.getElementById("next-rule-preview"),
@@ -1739,7 +2422,7 @@
 
       function renderRulesForDay() {
         var dayCfg = DAYS[state.dayIdx];
-        el.rulesTopTitle.textContent = "Day " + dayCfg.day + " 오늘의 근무 규칙 (기준일: " + dayCfg.dateStr + ")";
+        el.rulesTopTitle.textContent = "Day " + dayCfg.day + " 오늘의 근무 규칙 (기준일: " + dayCfg.dateStr + (dayCfg.complexityLabel ? " · " + dayCfg.complexityLabel : "") + ")";
         el.rulesGrid.innerHTML = "";
         dayCfg.rules.forEach(function (rule) {
           var div = document.createElement("div");
@@ -1785,11 +2468,88 @@
           }
           state.remainSec -= 1;
           updateTimerUI();
+          updateItemsUI();
           if (state.remainSec <= 0) {
             stopTimer();
             handleTimeout();
           }
         }, 1000);
+      }
+
+      function updateStressUI() {
+        var pct = Math.max(0, Math.min(STRESS_MAX, state.stress));
+        el.stressFill.style.width = pct + "%";
+        el.stressValue.textContent = pct + "%";
+        el.stressMeter.classList.remove("warn", "danger");
+        el.stressFill.classList.remove("warn", "danger");
+        el.stressValue.classList.remove("warn", "danger");
+
+        if (pct >= 70) {
+          el.stressMeter.classList.add("danger");
+          el.stressFill.classList.add("danger");
+          el.stressValue.classList.add("danger");
+        } else if (pct >= 35) {
+          el.stressMeter.classList.add("warn");
+          el.stressFill.classList.add("warn");
+          el.stressValue.classList.add("warn");
+        }
+      }
+
+      function updateItemsUI() {
+        el.countBacchus.textContent = "x" + state.bacchusLeft;
+        el.countCoffee.textContent = "x" + state.coffeeLeft;
+
+        var bacchusDisabled = state.gameOver || state.bacchusLeft <= 0 || state.stress <= 0;
+        var coffeeDisabled = state.gameOver || state.coffeeLeft <= 0 || state.waitingNext || state.remainSec >= TIME_LIMIT_SEC;
+
+        el.btnItemBacchus.disabled = bacchusDisabled;
+        el.btnItemCoffee.disabled = coffeeDisabled;
+
+        el.btnItemBacchus.title = state.bacchusLeft <= 0
+          ? "박카스 소진"
+          : (state.stress <= 0 ? "스트레스가 0%일 때는 사용할 수 없습니다" : "박카스 복용: 스트레스 30% 감소 (단축키 1)");
+        el.btnItemCoffee.title = state.coffeeLeft <= 0
+          ? "커피 소진"
+          : (state.waitingNext || state.remainSec >= TIME_LIMIT_SEC ? "손님 응대 중 시간이 줄었을 때 사용할 수 있습니다" : "커피 섭취: 현재 손님 제한시간 30초 리셋 (단축키 2)");
+      }
+
+      function showItemToast(message) {
+        if (state.toastTimerId) {
+          window.clearTimeout(state.toastTimerId);
+          state.toastTimerId = null;
+        }
+        el.itemToast.textContent = message;
+        el.itemToast.classList.remove("hidden");
+        state.toastTimerId = window.setTimeout(function () {
+          el.itemToast.classList.add("hidden");
+          state.toastTimerId = null;
+        }, 2000);
+      }
+
+      function useBacchus() {
+        if (state.gameOver || state.bacchusLeft <= 0 || state.stress <= 0) return;
+        state.bacchusLeft -= 1;
+        state.stress = Math.max(0, state.stress - BACCHUS_HEAL);
+        updateStressUI();
+        updateItemsUI();
+        el.stressMeter.classList.add("heal-flash");
+        window.setTimeout(function () {
+          el.stressMeter.classList.remove("heal-flash");
+        }, 650);
+        showItemToast("박카스 복용: 스트레스 -" + BACCHUS_HEAL + "% (현재 " + state.stress + "%)");
+      }
+
+      function useCoffee() {
+        if (state.gameOver || state.coffeeLeft <= 0 || state.waitingNext || state.remainSec >= TIME_LIMIT_SEC) return;
+        state.coffeeLeft -= 1;
+        state.remainSec = TIME_LIMIT_SEC;
+        updateTimerUI();
+        updateItemsUI();
+        el.timerReadout.classList.add("boost-flash");
+        window.setTimeout(function () {
+          el.timerReadout.classList.remove("boost-flash");
+        }, 650);
+        showItemToast("커피 섭취: 제한시간 " + TIME_LIMIT_SEC + "초 리셋");
       }
 
       function updateHeader(delta) {
@@ -1840,20 +2600,55 @@
         el.idBirth.textContent = cust.id.birth;
         el.idExpiry.textContent = cust.id.expiry;
 
+        el.idExtraRows.innerHTML = "";
+        if (cust.id.extraFields && cust.id.extraFields.length > 0) {
+          el.idExtraRows.classList.remove("hidden");
+          cust.id.extraFields.forEach(function (field) {
+            var extraRow = document.createElement("div");
+            extraRow.className = "doc-extra-row";
+            extraRow.innerHTML =
+              '<span>' + field.label + '</span>' +
+              '<strong' + (field.mono ? ' class="mono"' : '') + '>' + field.value + '</strong>';
+            el.idExtraRows.appendChild(extraRow);
+          });
+        } else {
+          el.idExtraRows.classList.add("hidden");
+        }
+
         // 2. 쿠폰
         if (!cust.coupon.hasCoupon) {
-          el.couponBody.innerHTML = '<div class="coupon-empty">제시한 쿠폰 없음</div>';
+          var emptySub = cust.coupon.emptyNote ? '<span class="coupon-empty-sub">' + cust.coupon.emptyNote + '</span>' : "";
+          el.couponBody.innerHTML = '<div class="coupon-empty">제시한 쿠폰 없음' + emptySub + '</div>';
         } else {
+          var couponExtrasHtml = "";
+          if (cust.coupon.extraFields && cust.coupon.extraFields.length > 0) {
+            couponExtrasHtml = '<div class="coupon-extra-rows">' +
+              cust.coupon.extraFields.map(function (field) {
+                return '<div class="coupon-extra-row"><span>' + field.label + '</span><strong' + (field.mono ? ' class="mono"' : '') + '>' + field.value + '</strong></div>';
+              }).join("") +
+              '</div>';
+          }
           el.couponBody.innerHTML =
             '<div class="coupon-name">' + cust.coupon.title + '</div>' +
             '<div class="coupon-meta-list">' +
               '<div class="coupon-meta-row"><span>유효기간</span><strong class="mono">' + cust.coupon.expiry + '</strong></div>' +
               '<div class="coupon-meta-row"><span>사용 조건</span><strong>' + cust.coupon.condition + '</strong></div>' +
               '<div class="coupon-meta-row"><span>적용 확인</span><strong>' + cust.coupon.target + '</strong></div>' +
-            '</div>';
+            '</div>' +
+            couponExtrasHtml;
         }
 
         // 3. 영수증
+        if (cust.receiptMeta) {
+          el.receiptMetaRow.classList.remove("hidden");
+          el.receiptMetaRow.innerHTML =
+            '<span class="mono">' + cust.receiptMeta.posNo + ' · ' + cust.receiptMeta.slipNo + '</span>' +
+            '<span class="mono">' + cust.receiptMeta.cardNo + '</span>';
+        } else {
+          el.receiptMetaRow.classList.add("hidden");
+          el.receiptMetaRow.innerHTML = "";
+        }
+
         el.receiptList.innerHTML = "";
         cust.items.forEach(function (item) {
           var row = document.createElement("div");
@@ -1868,10 +2663,21 @@
         });
         el.receiptPayMethod.textContent = cust.payMethod;
         el.receiptPayHolder.textContent = cust.payHolder;
+
+        if (cust.discountNote) {
+          el.receiptDiscountRow.classList.remove("hidden");
+          el.receiptDiscountRow.innerHTML = '<span>정산 메모</span><strong class="mono">' + cust.discountNote + '</strong>';
+        } else {
+          el.receiptDiscountRow.classList.add("hidden");
+          el.receiptDiscountRow.innerHTML = "";
+        }
+
         el.receiptTotal.textContent = cust.totalDisplay;
 
         updateHeader(0);
+        updateStressUI();
         startTimer();
+        updateItemsUI();
       }
 
       function judge(approved) {
@@ -1894,10 +2700,12 @@
           state.dayWrong += 1;
           state.totalWrong += 1;
           state.wage = Math.max(0, state.wage - FINE_AMOUNT);
+          state.stress = Math.min(STRESS_MAX, state.stress + STRESS_WRONG);
           AudioFX.playWrong();
         }
 
         triggerEdgeGlow(isCorrect);
+        updateStressUI();
 
         var stamp = document.createElement("div");
         stamp.className = "stamp-mark " + (approved ? "approve" : "deny");
@@ -1907,18 +2715,26 @@
 
         updateHeader(delta);
 
+        if (!isCorrect && state.stress >= STRESS_MAX) {
+          state.gameOver = true;
+          updateItemsUI();
+          showGameOver(cust.reason, false);
+          return;
+        }
+
         el.actionButtons.classList.add("hidden");
         el.feedbackPanel.classList.remove("hidden");
         el.feedbackPanel.classList.add(isCorrect ? "correct" : "wrong");
 
         el.feedbackTitle.textContent = isCorrect
           ? "정답입니다 — 시급 +" + formatWon(GAIN_AMOUNT) + " (현재 " + formatWon(state.wage) + ")"
-          : "오답입니다 — 벌금 -" + formatWon(FINE_AMOUNT) + " (현재 " + formatWon(state.wage) + ")";
+          : "오답입니다 — 벌금 -" + formatWon(FINE_AMOUNT) + " · 스트레스 +" + STRESS_WRONG + "% (현재 " + state.stress + "%)";
         el.feedbackReason.textContent = cust.reason;
 
         el.btnNext.textContent = (state.custIdx + 1 >= dayCfg.customers.length)
           ? "Day " + dayCfg.day + " 정산 보기 (Space)"
           : "다음 손님 맞이 (Space)";
+        updateItemsUI();
       }
 
       function handleTimeout() {
@@ -1931,21 +2747,31 @@
         state.dayWrong += 1;
         state.totalWrong += 1;
         state.wage = Math.max(0, state.wage - FINE_AMOUNT);
+        state.stress = Math.min(STRESS_MAX, state.stress + STRESS_TIMEOUT);
 
         AudioFX.playWrong();
         triggerEdgeGlow(false);
         updateHeader(-FINE_AMOUNT);
+        updateStressUI();
+
+        if (state.stress >= STRESS_MAX) {
+          state.gameOver = true;
+          updateItemsUI();
+          showGameOver(cust.reason, true);
+          return;
+        }
 
         el.actionButtons.classList.add("hidden");
         el.feedbackPanel.classList.remove("hidden");
         el.feedbackPanel.classList.add("wrong");
 
-        el.feedbackTitle.textContent = "제한 시간 초과 — 벌금 -" + formatWon(FINE_AMOUNT) + " (현재 " + formatWon(state.wage) + ")";
+        el.feedbackTitle.textContent = "제한 시간 초과 — 벌금 -" + formatWon(FINE_AMOUNT) + " · 스트레스 +" + STRESS_TIMEOUT + "% (현재 " + state.stress + "%)";
         el.feedbackReason.textContent = "30초 안에 판정을 내리지 못했습니다. (" + cust.reason + ")";
 
         el.btnNext.textContent = (state.custIdx + 1 >= dayCfg.customers.length)
           ? "Day " + dayCfg.day + " 정산 보기 (Space)"
           : "다음 손님 맞이 (Space)";
+        updateItemsUI();
       }
 
       function nextCustomer() {
@@ -1970,6 +2796,7 @@
 
         el.viewPlay.classList.add("hidden");
         el.viewResult.classList.remove("hidden");
+        el.resultCard.classList.remove("fired");
 
         var diff = state.wage - BASE_WAGE;
         var diffText = (diff >= 0 ? "+" : "-") + formatWon(Math.abs(diff));
@@ -1977,6 +2804,7 @@
         el.resDayServed.textContent = dayCfg.customers.length + "명";
         el.resDayCounts.textContent = state.dayCorrect + "건 / " + state.dayWrong + "건";
         el.resTotalCounts.textContent = state.totalCorrect + "건 / " + state.totalWrong + "건";
+        el.resStress.textContent = state.stress + "%";
         el.resDiff.textContent = diffText;
         el.resWage.textContent = formatWon(state.wage);
 
@@ -1987,10 +2815,46 @@
           el.resultSub.textContent = "오늘 근무를 마쳤습니다. 현재 시급으로 다음 일차를 이어갑니다.";
 
           el.nextRulePreview.classList.remove("hidden");
-          el.nextRulePreview.innerHTML = "<strong>내일(Day " + nextDayNum + ")부터 새 규칙이 1개 추가됩니다</strong>" + dayCfg.nextRulePreview;
+          var briefing = dayCfg.nextRuleBriefing;
+          var roadmapHtml = '<div class="rule-roadmap">' +
+            DAYS.map(function (d) {
+              var cls = "roadmap-step";
+              var statusText = "규칙 " + d.rules.length + "개";
+              if (d.day <= dayCfg.day) {
+                cls += " done";
+                statusText = "규칙 " + d.rules.length + "개 · 완료";
+              } else if (d.day === nextDayNum) {
+                cls += " next";
+                statusText = "규칙 " + d.rules.length + "개 (+1 추가)";
+              } else {
+                statusText = "규칙 " + d.rules.length + "개 · 예정";
+              }
+              return '<div class="' + cls + '"><strong>Day ' + d.day + '</strong><span>' + statusText + '</span></div>';
+            }).join("") +
+            '</div>';
+
+          el.nextRulePreview.innerHTML =
+            roadmapHtml +
+            '<div class="next-rule-header">' +
+              '<span class="next-rule-badge">' + briefing.badge + '</span>' +
+              '<strong class="next-rule-title">' + briefing.title + '</strong>' +
+            '</div>' +
+            '<p class="next-rule-desc">' + briefing.summary + '</p>' +
+            '<div class="next-rule-target">' + briefing.checkTarget + '</div>' +
+            '<div class="next-rule-examples">' +
+              '<div class="rule-ex-box pass">' +
+                '<span class="rule-ex-tag">' + briefing.passExample.label + '</span>' +
+                '<span class="rule-ex-text mono">' + briefing.passExample.text + '</span>' +
+              '</div>' +
+              '<div class="rule-ex-box fail">' +
+                '<span class="rule-ex-tag">' + briefing.failExample.label + '</span>' +
+                '<span class="rule-ex-text mono">' + briefing.failExample.text + '</span>' +
+              '</div>' +
+            '</div>';
+
           el.resultNote.textContent = state.dayWrong === 0
             ? "오늘 모든 손님을 실수 없이 정확히 판정했습니다."
-            : "오답이 " + state.dayWrong + "건 있었습니다. 내일은 추가 규칙도 함께 확인해 주세요.";
+            : "오답이 " + state.dayWrong + "건 있었습니다. 내일은 추가 규칙과 상세해진 서류를 함께 확인해 주세요.";
 
           el.btnNextDay.classList.remove("hidden");
           el.btnNextDay.textContent = "Day " + nextDayNum + " 출근하기";
@@ -2020,6 +2884,36 @@
         }
       }
 
+      function showGameOver(lastReason, isTimeout) {
+        stopTimer();
+        closeZoomModal();
+
+        var dayCfg = DAYS[state.dayIdx];
+        el.viewPlay.classList.add("hidden");
+        el.viewResult.classList.remove("hidden");
+        el.resultCard.classList.add("fired");
+
+        var diff = state.wage - BASE_WAGE;
+        var diffText = (diff >= 0 ? "+" : "-") + formatWon(Math.abs(diff));
+
+        el.resultKicker.textContent = "GAME OVER · FIRED (DAY " + dayCfg.day + ")";
+        el.resultTitle.textContent = "해고 통지서 — 스트레스 100% 도달";
+        el.resultSub.textContent = "피로와 스트레스가 한계(100%)에 도달해 점장으로부터 즉시 해고 통보를 받았습니다.";
+
+        el.resDayServed.textContent = (state.custIdx + 1) + "번째 손님에서 종료";
+        el.resDayCounts.textContent = state.dayCorrect + "건 / " + state.dayWrong + "건";
+        el.resTotalCounts.textContent = state.totalCorrect + "건 / " + state.totalWrong + "건";
+        el.resStress.textContent = "100% (해고)";
+        el.resDiff.textContent = diffText;
+        el.resWage.textContent = formatWon(state.wage);
+
+        el.nextRulePreview.classList.add("hidden");
+        el.resultNote.textContent = (isTimeout ? "제한 시간 초과로 인해 스트레스가 100%에 도달했습니다. " : "") +
+          "마지막 실수 사유: " + lastReason + " · 다음 도전에서는 박카스로 스트레스를 낮추고 커피로 시간을 관리해 보세요.";
+
+        el.btnNextDay.classList.add("hidden");
+      }
+
       function proceedToNextDay() {
         if (state.dayIdx + 1 >= DAYS.length) return;
         state.dayIdx += 1;
@@ -2043,6 +2937,12 @@
         state.totalCorrect = 0;
         state.totalWrong = 0;
         state.waitingNext = false;
+        state.stress = 0;
+        state.bacchusLeft = BACCHUS_MAX_USES;
+        state.coffeeLeft = COFFEE_MAX_USES;
+        state.gameOver = false;
+        el.itemToast.classList.add("hidden");
+        el.resultCard.classList.remove("fired");
 
         el.viewResult.classList.add("hidden");
         el.viewPlay.classList.remove("hidden");
@@ -2099,6 +2999,8 @@
       el.btnNext.addEventListener("click", nextCustomer);
       el.btnNextDay.addEventListener("click", proceedToNextDay);
       el.btnRestart.addEventListener("click", restartGame);
+      el.btnItemBacchus.addEventListener("click", useBacchus);
+      el.btnItemCoffee.addEventListener("click", useCoffee);
 
       el.cardId.addEventListener("click", function () { openZoomDocument("신분증", el.cardId); });
       el.cardCoupon.addEventListener("click", function () { openZoomDocument("할인·행사 쿠폰", el.cardCoupon); });
@@ -2134,6 +3036,16 @@
         }
         if (el.viewPlay.classList.contains("hidden")) return;
         var key = evt.key.toLowerCase();
+        if (key === "1") {
+          evt.preventDefault();
+          useBacchus();
+          return;
+        }
+        if (key === "2") {
+          evt.preventDefault();
+          useCoffee();
+          return;
+        }
         if (!state.waitingNext) {
           if (key === "a") {
             evt.preventDefault();
@@ -2148,6 +3060,8 @@
         }
       });
 
+      el.iconBacchus.src = ITEM_ICONS.bacchus;
+      el.iconCoffee.src = ITEM_ICONS.coffee;
       updateMuteButtonUI();
       renderCustomer();
     })();
